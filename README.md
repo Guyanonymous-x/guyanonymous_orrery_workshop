@@ -60,3 +60,7 @@ Each version folder has a `CHANGELOG.md` with the full history of that version.
 ## Sources
 
 Key data sources are listed in each version's changelog and inside the app's region overview, including Kirkpatrick et al. 2024 (20-pc census), McKee et al. 2015, Sumi et al. 2023, Redfield & Linsky 2008, Raghavan et al. 2010, Holman & Wiegert 1999 and Kopparapu et al. 2013.
+
+## License
+
+Free for non-commercial use, under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). The star systems, regions and exports you make with it are yours, including for commercial use. For any other commercial use of the software, open an issue titled "Commercial license request" to ask for permission.
